@@ -1,0 +1,11 @@
+
+ Performance counter stats for './desvio aleatorio if' (5 runs):
+
+        8766142535      cycles                                                                  ( +-  0.02% )
+        4934128687      instructions                                                            ( +-  0.00% )
+        1642098792      branches                                                                ( +-  0.00% )
+         325993943      branch-misses                                                           ( +-  0.01% )
+           2201.77 msec task-clock                                                              ( +-  0.01% )
+
+       2.202068450 +- 0.000344487 seconds time elapsed  ( +-  0.02% )
+

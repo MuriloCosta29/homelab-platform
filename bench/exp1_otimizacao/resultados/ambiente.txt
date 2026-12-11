@@ -1,0 +1,11 @@
+data: 2026-12-09T08:57:48-03:00
+kernel: 7.0.0-44-generic
+gcc: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+governor: performance 
+perf_event_paranoid: 1
+CPU(s):                                  6
+Model name:                              Intel(R) Core(TM) i5-8400 CPU @ 2.80GHz
+CPU(s) scaling MHz:                      96%
+L1d cache:                               192 KiB (6 instances)
+L2 cache:                                1.5 MiB (6 instances)
+L3 cache:                                9 MiB (1 instance)

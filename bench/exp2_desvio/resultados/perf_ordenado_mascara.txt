@@ -1,0 +1,11 @@
+
+ Performance counter stats for './desvio ordenado mascara' (5 runs):
+
+        1510885209      cycles                                                                  ( +-  0.05% )
+        5261634515      instructions                                                            ( +-  0.00% )
+         659200303      branches                                                                ( +-  0.00% )
+            208971      branch-misses                                                           ( +-  0.09% )
+            380.07 msec task-clock                                                              ( +-  0.13% )
+
+       0.380372412 +- 0.000508834 seconds time elapsed  ( +-  0.13% )
+

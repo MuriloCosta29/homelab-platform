@@ -1,0 +1,5 @@
+data: 2026-12-09T09:12:43-03:00
+kernel: 7.0.0-44-generic
+gcc: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+governor: performance 
+flags: -O1 -fno-if-conversion -fno-if-conversion2

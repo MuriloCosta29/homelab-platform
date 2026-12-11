@@ -1,0 +1,11 @@
+
+ Performance counter stats for './desvio aleatorio mascara' (5 runs):
+
+        1503394458      cycles                                                                  ( +-  0.11% )
+        5248456615      instructions                                                            ( +-  0.00% )
+         656472669      branches                                                                ( +-  0.00% )
+             36812      branch-misses                                                           ( +-  1.08% )
+            379.58 msec task-clock                                                              ( +-  0.31% )
+
+       0.379905088 +- 0.001182944 seconds time elapsed  ( +-  0.31% )
+

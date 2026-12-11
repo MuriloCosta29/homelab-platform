@@ -1,0 +1,9 @@
+
+ Performance counter stats for './soma_O0' (5 runs):
+
+        4788533083      cycles                                                                  ( +-  0.00% )
+        7217777313      instructions                                                            ( +-  0.00% )
+           1205.16 msec task-clock                                                              ( +-  0.13% )
+
+       1.204919316 +- 0.001447162 seconds time elapsed  ( +-  0.12% )
+

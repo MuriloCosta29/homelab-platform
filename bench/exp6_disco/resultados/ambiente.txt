@@ -1,0 +1,16 @@
+data: 2026-12-09T14:39:01-03:00
+kernel: 7.0.0-44-generic
+arquivo: 100 MB
+--- disco
+NAME MODEL            ROTA   SIZE TRAN
+sda  WDC WDS240G2G0A-    0 223.6G sata
+max_sectors_kb=4096
+read_ahead_kb=128
+nr_requests=64
+queue_depth=32
+sata_link: 6.0 Gbps
+--- rede
+enp2s0 velocidade (Mb/s): 1000
+--- controladores (lspci)
+00:17.0 SATA controller: Intel Corporation Cannon Lake PCH SATA AHCI Controller (rev 10)
+02:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller (rev 15)

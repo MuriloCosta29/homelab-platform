@@ -1,0 +1,11 @@
+
+ Performance counter stats for './desvio ordenado if' (5 runs):
+
+        1002284592      cycles                                                                  ( +-  0.01% )
+        4935501926      instructions                                                            ( +-  0.00% )
+        1642896712      branches                                                                ( +-  0.00% )
+            335233      branch-misses                                                           ( +-  1.62% )
+            252.84 msec task-clock                                                              ( +-  0.38% )
+
+       0.252588240 +- 0.000425880 seconds time elapsed  ( +-  0.17% )
+

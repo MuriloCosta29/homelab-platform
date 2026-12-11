@@ -1,0 +1,7 @@
+cenario,repeticao,tempo_real_s,tempo_cpu_s,page_faults,major_faults,interrupcoes_total,timer_loc,disco_ahci
+cache,1,0.0313,0.0254,64,0,213,135,0
+cache,2,0.0260,0.0255,64,0,240,177,0
+cache,3,0.0259,0.0255,65,0,259,193,0
+direto,1,7.3365,0.2103,64,0,34768,9011,25604
+direto,2,5.2384,0.1751,62,0,32453,6718,25600
+direto,3,7.3274,0.2072,64,0,34695,8955,25604

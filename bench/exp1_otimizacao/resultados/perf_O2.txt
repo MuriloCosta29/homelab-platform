@@ -1,0 +1,9 @@
+
+ Performance counter stats for './soma_O2' (5 runs):
+
+         299229296      cycles                                                                  ( +-  0.05% )
+        1148470872      instructions                                                            ( +-  0.00% )
+             75.80 msec task-clock                                                              ( +-  0.52% )
+
+       0.076106155 +- 0.000403134 seconds time elapsed  ( +-  0.53% )
+

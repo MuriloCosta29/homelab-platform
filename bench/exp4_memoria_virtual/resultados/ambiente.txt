@@ -1,0 +1,5 @@
+data: 2026-12-09T14:16:19-03:00
+kernel: 7.0.0-44-generic
+gcc: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+governor: performance 
+thp: always [madvise] never
