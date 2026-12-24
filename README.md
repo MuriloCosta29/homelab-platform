@@ -68,6 +68,7 @@ Ubuntu Server
 ## Repository Structure
 
 ```text
+bench/             Perfomance study of my server
 docs/decisions/    Architecture decision records (ADRs)
 docs/runbooks/     Operational step-by-step guides
 docs/references/   External references and study notes
