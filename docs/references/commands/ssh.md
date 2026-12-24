@@ -15,3 +15,13 @@ Have Careful! Because I made two mistakes, when I'm deactivating the PasswordAut
 
 1. I don't reload the SSH.
 2. I don't change the file `/etc/ssh/sshd_config.d/50-cloud-init.conf`. In the documetation, the author makes it clear, we have to change this file.
+
+ssh -o PubkeyAuthentication=no murilo@192.168.0.50
+
+-o: Vem de option (opção)
+
+`PubkeyAuthentication=no`: É a opção passada para o `-o`. Ela desativa a autenticação por chave pública (as chaves SSH armazenadas em ~/.ssh/). Com isso, o cliente SSH não tenta enviar nenhuma chave e parte direto para o próximo método aceito pelo servidor — que normalmente é pedir a senha do usuário.
+
+---
+
+sshd_config é o servidor (recebe conexões) e ssh_config é o cliente (faz conexões).

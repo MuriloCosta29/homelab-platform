@@ -26,3 +26,5 @@ How to undo the change.
 ## Troubleshooting
 
 Problem, cause, and fix.
+
+NOTE: Troubleshooting is used only when the step by step don't work.

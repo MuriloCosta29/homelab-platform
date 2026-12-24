@@ -20,7 +20,7 @@
 - Local network: 192.168.0.0/24
 - Gateway: 192.168.0.1
 - Mac IP: 192.168.0.168
-- Ubuntu Server IP: 192.168.0.50
+- Ubuntu Server IP: 192.168.0.50 (static, set with Netplan, see [ADR-0002](./decisions/0002-dhcp-and-static-ip-in-netplan.md))
 - Ubuntu network interface: enp2s0
 - DNS: `[1.1.1.1, 8.8.8.8]`
 
@@ -28,7 +28,7 @@
 
 - Administrative user: murilo
 - Deploy user: none yet
-- SSH method: key (password auth still enable)
+- SSH method: key (password auth disabled)
 - SSH port: 22
 
 ## Router
@@ -55,6 +55,4 @@ TP-LINK(192.168.0.x) Create a sub-net inside Intelbras network.
 ↓
 That's make the network be translated two(2) times, generating a Double NAT.
 
-More in [ADR-0003](./decisions/0003-why-i-choose-double-nat.md)
-
-- For now, the ADR don't exist, but I'm writing it.
+- ADR-0003 (why double NAT) was lost when I formatted my Mac. To be rewritten.
