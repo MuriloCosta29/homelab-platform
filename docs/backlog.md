@@ -68,6 +68,7 @@ Search about: IPAM -> Big companys use this instead DHCP and netplan
 - [ ] Automate Docker.
 - [ ] Automate Nginx.
 - [ ] Rebuild the server from scratch with a playbook.
+- [ ] Script: remove a user and everything left behind (home, `/etc/sudoers.d` file, extra group). List first, delete only after confirmation.
 
 ## Phase 9: Backups
 
