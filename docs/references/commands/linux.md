@@ -40,3 +40,29 @@ NF = Number of Fields in the current line.
 $NF = The value of the last field (using $ with NF accesses the last column).
 
 ---
+
+ln = link.
+-s = symbolic
+`ln -s`
+
+`ls -li`
+-i mostra o INODE de um arquivo que é tipo o CPF dele.
+
+---
+
+`useradd -m` -> Create an user in `/home`;
+`sudo usermod -s /bin/bash teste` -> Muda o shell padrão do usuário;
+`sudo passwd teste` -> add a password to the user teste;
+
+- `sudo passwd -S teste` -> Status of password.
+  - `teste P 2026-12-25 0 99999 7 -1` -> P = password defined.
+
+`sudo groupadd estudo` -> Create a group called estudo
+
+- `sudo usermod -aG estudo teste` -> add an user in a secundary group without remove them from the groups they are already in.
+  - `-a(append)` -> informated group be add to the list of actual secundary groups of the user, instead replace all.
+  - `-G(groups)`: Define the secundary list aos quais the user will belong.
+
+`id teste` -> Display current user and group identity.
+
+`sudo -l -U teste` -> See if the user can use sudo.
