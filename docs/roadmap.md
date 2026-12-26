@@ -17,7 +17,7 @@
 - [x] Test `ping` from the Mac to the Ubuntu Server.
 - [x] Test internet access from Ubuntu by IP: `ping 1.1.1.1`.
 - [x] Test DNS from Ubuntu: `resolvectl query google.com`.
-- [ ] Record the final configuration in `docs/inventory.md`.
+- [x] Record the final configuration in `docs/inventory.md`.
 - [ ] Write a learning note explaining DHCP, Netplan, gateway, subnet, and DNS.
 - [ ] Draft the first blog post.
 
