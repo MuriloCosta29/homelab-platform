@@ -21,7 +21,7 @@ A problem along the way:
 `visudo: /etc/sudoers.d/teste busy, try again later: Resource temporarily unavailable (os error 11)`
 
 How I solved it: I searched.
-[AskUbuntu](https://askubuntu.com/questions/932490/issue-in-running-sudo-visudo-command-visudo-etc-sudoers-busy-try-again-later)
+[Ask Ubuntu](https://askubuntu.com/questions/932490/issue-in-running-sudo-visudo-command-visudo-etc-sudoers-busy-try-again-later)
 
 1. I read it!
 2. I found the command: `sudo lsof /etc/sudoers`
@@ -42,5 +42,7 @@ Deleting everything I did:
 
 _**What did I do?**_
 Privilege delegation with visudo and /etc/sudoers.d/ is the practical application of the Principle of Least Privilege (PoLP) using drop-in files.
+
+- I'm now using drop-in files to [SSH Hardening](./ssh-hardening.md.md)
 
 - `drop-in` files are smaller, isolated files that we usually place in directories ending with `.d/`, such as `/etc/sudoers.d/`, so they extend and override the main configuration of a service.

@@ -25,11 +25,11 @@
 
 Decision recorded in `docs/decisions/0001-dedicated-ssh-key.md`.
 
-- [ ] Install and enable OpenSSH Server.
-- [ ] Create an SSH key on the Mac if needed.
-- [ ] Copy the public key to Ubuntu.
-- [ ] Test SSH with key authentication.
-- [ ] Disable root SSH login.
-- [ ] Disable password authentication after key login is confirmed.
-- [ ] Record the procedure in `docs/runbooks/ssh-access.md`.
+- [x] Install and enable OpenSSH Server.
+- [x] Create an SSH key on the Mac if needed.
+- [x] Copy the public key to Ubuntu.
+- [x] Test SSH with key authentication.
+- [x] Disable root SSH login.
+- [x] Disable password authentication after key login is confirmed.
+- [x] Record the procedure in `docs/runbooks/ssh-access.md`.
 - [ ] Write a blog post about secure remote access.

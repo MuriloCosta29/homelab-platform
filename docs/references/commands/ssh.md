@@ -25,3 +25,7 @@ ssh -o PubkeyAuthentication=no murilo@192.168.0.50
 ---
 
 sshd_config é o servidor (recebe conexões) e ssh_config é o cliente (faz conexões).
+
+---
+
+`sudo sshd -t` <- Only test if have error

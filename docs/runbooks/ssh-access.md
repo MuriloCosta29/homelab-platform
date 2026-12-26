@@ -1,50 +1,32 @@
 # Runbook: SSH access
 
-Last updated: 2026-12-24
+Last updated: 2026-12-26
 
 ## Goal
 
-Guide to deactivate and activate the password to enter in the Ubuntu Server.
+Connect from the Mac to the Ubuntu Server using an SSH key stored in 1Password.
 
 ## Before you start
 
-- SSH key login already working.
-- A second SSH session open, in case something goes wrong.
-- A user with `sudo`.
-- Physical access to the server (monitor and keyboard) as a last resort.
+- OpenSSH Server turned on in Ubuntu (I did it on the first boot).
+- 1Password on the Mac, with the SSH agent turned on.
+- A working session on the server, to add the public key.
 
 ## Steps
 
-1. Open the file: `sudoedit /etc/ssh/sshd_config.d/50-cloud-init.conf`
-2. Set `PasswordAuthentication no`.
-3. Test the config: `sudo sshd -t` (no output means OK).
-4. Restart SSH: `sudo service ssh restart`
-
-Reference: [Ask Ubuntu](https://askubuntu.com/questions/435615/disable-password-authentication-in-ssh)
+1. Create an SSH key in 1Password.
+2. Copy the public key: `Developer` -> `SSH Agent` -> `View Key` -> `Public Key`.
+3. On the server, add the public key to `~/.ssh/authorized_keys` (one key per line).
+4. Disable password login: [Deactivating PasswordAuthentication](deactivating-password-authentication.md), only after the test below works.
 
 ## Verify
 
-Run on the server (expected: `passwordauthentication no`):
+Run on the Mac, in a new terminal:
 
-`sudo sshd -T | grep -i passwordauthentication`
+`ssh murilo@192.168.0.50`
 
-Run on the Mac (expected: `Permission denied (publickey)`):
-
-`ssh -o PubkeyAuthentication=no murilo@192.168.0.50`
+Expected: 1Password asks for authorization and you get in without the server password.
 
 ## Rollback
 
-1. `sudoedit /etc/ssh/sshd_config.d/50-cloud-init.conf`
-2. Set `PasswordAuthentication yes`.
-3. Test the config: `sudo sshd -t`
-4. Restart SSH: `sudo service ssh restart`
-
-## Troubleshooting
-
-### Password login is still accepted
-
-**Problem:** the server still asks for a password after setting `PasswordAuthentication no` in `sshd_config`.
-
-**Cause:** `sshd_config.d/50-cloud-init.conf` sets it to `yes`. It is read first, and SSH keeps the first value.
-
-**Fix:** set it to `no` in that file, run `sudo sshd -t` and restart SSH.
+Remove the key's line from `~/.ssh/authorized_keys`. Keep another way in before you do it.
