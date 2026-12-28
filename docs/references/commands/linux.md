@@ -1,5 +1,7 @@
 # Linux
 
+---
+
 ## File System Hierarchy(FHS) - Linux
 
 `man hier` -> Show the Filesystem Hierarchy Standard(FHS) manual.
