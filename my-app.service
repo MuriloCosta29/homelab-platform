@@ -1,0 +1,16 @@
+# Metadata = data about data
+# Metadata and dependencies.
+[Unit]
+Description=Python web server
+After=network.target
+
+# "How do the work"
+[Service]
+ExecStart=python3 -m http.server
+WorkingDirectory=/home/murilo/homelab-platform/site
+Restart=on-failure
+User=murilo
+
+# How the service are installed when we inicialize with system enable.
+[Install]
+WantedBy=multi-user.target
