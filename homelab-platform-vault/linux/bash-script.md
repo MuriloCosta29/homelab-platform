@@ -27,7 +27,14 @@ Pra ver os status de um processos que eu vi em infra de software, sendo eles: re
 
 PPID -> Parent PID, **quem criou** o processo.
 
-`pgrep` -> Process grep
+`pgrep` -> Process grep - OBS: Eu estava usando pgrep e nos estudos atuais, percebi que se eu s'p usar o pgrep seco, ele vai me jogar um monte de PID que não vou saber pra que serve em nada, então eu achei uma uma forma melhor:
+
+`pgrep -a <o-que-eu-quero>` -> Dessa forma ele dá a "etiqueta" do PID.
+man pgrep -a info:
+"""
+Include process ancestors in the match list. By default, the current pgrep or pkill
+process and all of its ancestors are excluded (unless -v is used).
+"""
 
 `ps -o pid,ppid,cmd,state -p <PID>`
 
