@@ -63,6 +63,9 @@ estado.
 
 `journalctl -u <service> -f`: Ler logs em tempo real quando serviço falhar e
 não subir.
+`-u` ou `--unit` -> Unit. Mostra apenas a mensagem de um serviço.
+`-f` ou `--follow` -> Deixa o terminal aberto, e continua exibindo os logs em
+tempo real.
 
 ---
 
@@ -123,3 +126,36 @@ Pesquisando pra lá, entrando em site suspeito pra cá, achei esse post salvador
 
 Solução: `sytemctl enable meu-app.service` -> Ativa serviço no boot.
 Linha fica assim: `Loaded: loaded (/etc/systemd/system/meu-app.service; enabled; preset: enabled)`
+
+## Por que quando faço systemctl daemon-reload depois de corrigir um problema no .service ele não volta há funcionar?
+
+**Resposta**: O systemctl daemon-reload somente **RELÊ** as fichas dos arquivos.
+Ele não reincia eles.
+
+> [!info] Estou anotando isso depois, porque foi quando quebrei o serviço, que fui nos logs,
+> consertei, reiniciei com o daemon-reload e percebi que ele não voltava automaticamente,
+> que percebi que ele não REINICIAVA o serviço, ele RELIA.
+
+---
+
+## Troubleshooting
+
+### Serviço renomeado não sobe (`request repeated too quickly`)
+
+**Problema:** renomeei o `meu-app.service` para `my-app.service`, e o novo falhava.
+
+**Causa:** o `meu-app` antigo continuava rodando e ocupando a porta 8000. Renomear o arquivo não para o processo.
+
+**Como achei:** `systemctl list-units --type=service --all` mostrou o serviço antigo. `sudo ss -ltnp` também mostra quem está em cada porta.
+
+**Solução:**
+
+1. `sudo systemctl stop meu-app`
+2. `sudo systemctl disable meu-app`
+3. `sudo systemctl daemon-reload`
+4. `sudo systemctl restart my-app`
+5. `systemctl status my-app` (esperado: `active`)
+
+**O que não era:** o dono do arquivo ser `murilo`. Isso não derruba o serviço, mas o dono deve ser `root` por segurança: `sudo chown root:root /etc/systemd/system/my-app.service`
+
+**Dica:** `request repeated too quickly` é só o systemd desistindo. O motivo está nas linhas anteriores do `journalctl -u my-app`.
