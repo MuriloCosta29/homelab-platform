@@ -4,20 +4,12 @@ A hands-on platform engineering lab built on an Ubuntu Server.
 
 ## Current Focus
 
-Updated: 2026-09-19
-Learn about:
+Updated: 2027-01-02
 
-- Ports
-- TCP
-- UDP
-- IP Addressing
-- Subnetting
-- DNS
-- NAT
-- Routing
-- Some tools like: ping, traceroutes, dig, ss, tcp dump
+Learning Linux basics.
 
-Roadmap:[Click here to see](/docs/learning/networking-roadmap.md)
+> My previous focus was networking, but things changed: I'm learning Linux
+> first and will go back to networking afterwards.
 
 ## Goal
 
